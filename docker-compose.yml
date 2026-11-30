@@ -1,0 +1,9 @@
+services:
+  aavaz:
+    build: .
+    container_name: aavaz-app
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+    restart: unless-stopped

@@ -1,0 +1,12 @@
+{
+  "name": "aavaz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A multilingual government welfare scheme discovery prototype",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
